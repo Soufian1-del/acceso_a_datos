@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_2.xsd"
+             version="3.2">
+
+    <persistence-unit name="ad-p22" transaction-type="RESOURCE_LOCAL">
+        <class>es.fplumara.dam.ad.p22.modelo.Tarea</class>
+
+        <properties>
+            <!-- Conexión a MariaDB: cambia TU_USUARIO y TU_CONTRASENA por los tuyos -->
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:mariadb://localhost:3306/ad_p22"/>
+            <property name="jakarta.persistence.jdbc.user" value="alumno846"/>
+            <property name="jakarta.persistence.jdbc.password" value="5raxgrqt_6a87qtbn"/>
+
+            <!-- Las tablas las crea init.sql: Hibernate no toca el esquema -->
+            <property name="jakarta.persistence.schema-generation.database.action" value="none"/>
+
+            <!-- Muestra en la consola cada sentencia SQL que envía Hibernate -->
+            <property name="hibernate.show_sql" value="true"/>
+        </properties>
+    </persistence-unit>
+</persistence>
